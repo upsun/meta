@@ -500,9 +500,9 @@
           "min_disk_size": 256,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "26.3.75.5",
+            "raw": "26.3.76.2",
             "majorMinor": "26.3",
-            "normalized": "26.3.75"
+            "normalized": "26.3.76"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -6374,9 +6374,9 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "24.22.3-1nodesource1",
-            "majorMinor": "24.22",
-            "normalized": "24.22.3"
+            "raw": "24.23.0-1nodesource1",
+            "majorMinor": "24.23",
+            "normalized": "24.23.0"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -6413,9 +6413,9 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "26.13.1-1nodesource1",
-            "majorMinor": "26.13",
-            "normalized": "26.13.1"
+            "raw": "26.14.0-1nodesource1",
+            "majorMinor": "26.14",
+            "normalized": "26.14.0"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -9700,7 +9700,7 @@
           "internal_status": "active"
         },
         "upstream": {
-          "status": "deprecated",
+          "status": "retired",
           "releaseDate": "2025-05-02T00:00:00.000Z",
           "eoasFrom": "2025-08-04T00:00:00.000Z",
           "eolFrom": "2026-12-01T00:00:00.000Z",
