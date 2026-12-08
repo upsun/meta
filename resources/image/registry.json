@@ -457,9 +457,9 @@
           "min_disk_size": 256,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "26.8.54.12",
+            "raw": "26.8.58.3",
             "majorMinor": "26.8",
-            "normalized": "26.8.54"
+            "normalized": "26.8.58"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -8436,6 +8436,56 @@
           "supports_horizontal_scaling": null
         }
       },
+      "19": {
+        "upsun": {
+          "status": "incoming",
+          "internal_support": false,
+          "internal_status": "active"
+        },
+        "upstream": {
+          "status": "incoming",
+          "releaseDate": "2026-11-19T00:00:00.000Z",
+          "eoasFrom": null,
+          "eolFrom": "2031-11-19T00:00:00.000Z",
+          "isLts": false,
+          "isMaintained": true,
+          "isEoas": false,
+          "isEol": false
+        },
+        "manifest": {
+          "endpoints": {
+            "postgresql": {
+              "port": 5432,
+              "default": true,
+              "privileges": {
+                "main": "admin"
+              },
+              "default_database": "main"
+            },
+            "postgresql-replica": {
+              "port": 5432,
+              "privileges": {
+                "main": "ro"
+              },
+              "default_database": "main"
+            }
+          },
+          "min_cpu_size": 0.1,
+          "min_mem_size": 448,
+          "is_persistent": null,
+          "min_disk_size": 256,
+          "allow_scale_up": true,
+          "package_version": {
+            "raw": "3.6.4+dfsg-2.pgdg13+2",
+            "majorMinor": "3.6",
+            "normalized": "3.6.4"
+          },
+          "allow_scale_down": true,
+          "storage_mount_point": "/mnt",
+          "default_container_profile": "HIGH_MEMORY",
+          "supports_horizontal_scaling": null
+        }
+      },
       "9.6": {
         "upsun": {
           "status": "retired",
@@ -9683,9 +9733,9 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "8.8.4-0psh1",
+            "raw": "8.8.5-0psh1",
             "majorMinor": "8.8",
-            "normalized": "8.8.4"
+            "normalized": "8.8.5"
           },
           "allow_scale_down": true,
           "storage_mount_point": null,
