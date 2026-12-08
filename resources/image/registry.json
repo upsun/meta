@@ -9746,7 +9746,7 @@
       "8.0": {
         "upsun": {
           "status": "supported",
-          "internal_support": true,
+          "internal_support": false,
           "internal_status": "active"
         },
         "upstream": {
