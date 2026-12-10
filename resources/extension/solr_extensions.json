@@ -6,6 +6,9 @@
         "9.9": {
           "status": "available"
         },
+        "9.11": {
+          "status": "available"
+        },
         "10.0": {
           "status": "available"
         }
@@ -16,6 +19,9 @@
       "versions": {
         "9.9": {
           "status": "available"
+        },
+        "9.11": {
+          "status": "available"
         }
       }
     },
@@ -23,6 +29,9 @@
       "description": "Result clustering capabilities for grouped search output.",
       "versions": {
         "9.9": {
+          "status": "available"
+        },
+        "9.11": {
           "status": "available"
         },
         "10.0": {
@@ -34,6 +43,9 @@
       "description": "Cross-data-center replication and failover tooling.",
       "versions": {
         "9.9": {
+          "status": "available"
+        },
+        "9.11": {
           "status": "available"
         },
         "10.0": {
@@ -55,6 +67,9 @@
         "9.9": {
           "status": "available"
         },
+        "9.11": {
+          "status": "available"
+        },
         "10.0": {
           "status": "available"
         }
@@ -64,6 +79,9 @@
       "description": "Repository plugin for backups and snapshots on Google Cloud Storage.",
       "versions": {
         "9.9": {
+          "status": "available"
+        },
+        "9.11": {
           "status": "available"
         },
         "10.0": {
@@ -76,6 +94,9 @@
       "versions": {
         "9.9": {
           "status": "available"
+        },
+        "9.11": {
+          "status": "available"
         }
       }
     },
@@ -83,6 +104,9 @@
       "description": "HDFS integration for repository and storage operations.",
       "versions": {
         "9.9": {
+          "status": "available"
+        },
+        "9.11": {
           "status": "available"
         }
       }
@@ -92,6 +116,9 @@
       "versions": {
         "9.9": {
           "status": "available"
+        },
+        "9.11": {
+          "status": "available"
         }
       }
     },
@@ -99,6 +126,9 @@
       "description": "JWT authentication support for Solr APIs.",
       "versions": {
         "9.9": {
+          "status": "available"
+        },
+        "9.11": {
           "status": "available"
         },
         "10.0": {
@@ -110,6 +140,9 @@
       "description": "Automatic language identification update processor.",
       "versions": {
         "9.9": {
+          "status": "available"
+        },
+        "9.11": {
           "status": "available"
         },
         "10.0": {
@@ -130,6 +163,9 @@
       "versions": {
         "9.9": {
           "status": "available"
+        },
+        "9.11": {
+          "status": "available"
         }
       }
     },
@@ -137,6 +173,9 @@
       "description": "Learning To Rank query reranking framework.",
       "versions": {
         "9.9": {
+          "status": "available"
+        },
+        "9.11": {
           "status": "available"
         },
         "10.0": {
@@ -150,6 +189,9 @@
         "9.9": {
           "status": "available"
         },
+        "9.11": {
+          "status": "available"
+        },
         "10.0": {
           "status": "available"
         }
@@ -159,6 +201,9 @@
       "description": "Repository plugin for backups and snapshots on S3-compatible storage.",
       "versions": {
         "9.9": {
+          "status": "available"
+        },
+        "9.11": {
           "status": "available"
         },
         "10.0": {
@@ -172,6 +217,9 @@
         "9.9": {
           "status": "available"
         },
+        "9.11": {
+          "status": "available"
+        },
         "10.0": {
           "status": "available"
         }
@@ -181,6 +229,9 @@
       "description": "SQL query parser and SQL request handler support.",
       "versions": {
         "9.9": {
+          "status": "available"
+        },
+        "9.11": {
           "status": "available"
         },
         "10.0": {

@@ -457,9 +457,9 @@
           "min_disk_size": 256,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "26.8.59.11",
+            "raw": "26.8.60.11",
             "majorMinor": "26.8",
-            "normalized": "26.8.59"
+            "normalized": "26.8.60"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -2160,9 +2160,9 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "1.26.11-0psh1",
+            "raw": "1.26.12-0psh1",
             "majorMinor": "1.26",
-            "normalized": "1.26.11"
+            "normalized": "1.26.12"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -3316,9 +3316,9 @@
           "min_disk_size": null,
           "allow_scale_up": null,
           "package_version": {
-            "raw": "9.12.0-0psh1",
-            "majorMinor": "9.12",
-            "normalized": "9.12.0"
+            "raw": "9.13.0-0psh1",
+            "majorMinor": "9.13",
+            "normalized": "9.13.0"
           },
           "allow_scale_down": null,
           "storage_mount_point": null,
@@ -6335,9 +6335,9 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "22.23.5-1nodesource1",
-            "majorMinor": "22.23",
-            "normalized": "22.23.5"
+            "raw": "22.24.0-1nodesource1",
+            "majorMinor": "22.24",
+            "normalized": "22.24.0"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -6374,9 +6374,9 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "24.23.0-1nodesource1",
-            "majorMinor": "24.23",
-            "normalized": "24.23.0"
+            "raw": "24.24.0-1nodesource1",
+            "majorMinor": "24.24",
+            "normalized": "24.24.0"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -6413,9 +6413,9 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "26.14.0-1nodesource1",
-            "majorMinor": "26.14",
-            "normalized": "26.14.0"
+            "raw": "26.15.0-1nodesource1",
+            "majorMinor": "26.15",
+            "normalized": "26.15.0"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -8666,9 +8666,9 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "3.14.10-0psh1",
+            "raw": "3.14.11-0psh1",
             "majorMinor": "3.14",
-            "normalized": "3.14.10"
+            "normalized": "3.14.11"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -10218,7 +10218,7 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "4.1.0~preview1-0psh1",
+            "raw": "4.1.0~preview2-0psh1",
             "majorMinor": "4.1",
             "normalized": "4.1.0"
           },
@@ -10769,6 +10769,46 @@
             "raw": "10.0.0-0psh2",
             "majorMinor": "10.0",
             "normalized": "10.0.0"
+          },
+          "allow_scale_down": true,
+          "storage_mount_point": "/mnt",
+          "default_container_profile": "HIGH_MEMORY",
+          "supports_horizontal_scaling": null
+        }
+      },
+      "9.11": {
+        "upsun": {
+          "status": "supported",
+          "internal_support": true,
+          "internal_status": "active"
+        },
+        "upstream": {
+          "status": "supported",
+          "releaseDate": "2022-05-11T00:00:00.000Z",
+          "eoasFrom": null,
+          "eolFrom": null,
+          "isLts": false,
+          "isMaintained": true,
+          "isEoas": false,
+          "isEol": false
+        },
+        "manifest": {
+          "endpoints": {
+            "solr": {
+              "port": 8080,
+              "scheme": "solr",
+              "default": true
+            }
+          },
+          "min_cpu_size": 0.1,
+          "min_mem_size": 448,
+          "is_persistent": null,
+          "min_disk_size": 256,
+          "allow_scale_up": true,
+          "package_version": {
+            "raw": "9.11.0-0psh1",
+            "majorMinor": "9.11",
+            "normalized": "9.11.0"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -11378,9 +11418,9 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "9.1.4-0psh1",
+            "raw": "9.1.5-0psh1",
             "majorMinor": "9.1",
-            "normalized": "9.1.4"
+            "normalized": "9.1.5"
           },
           "allow_scale_down": true,
           "storage_mount_point": null,
@@ -12567,9 +12607,9 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "1.14.0+php86-1",
+            "raw": "1.14.1+php86-2",
             "majorMinor": "1.14",
-            "normalized": "1.14.0"
+            "normalized": "1.14.1"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -12610,9 +12650,9 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "1.14.0+php85-1",
+            "raw": "1.14.1+php85-2",
             "majorMinor": "1.14",
-            "normalized": "1.14.0"
+            "normalized": "1.14.1"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -12653,9 +12693,9 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "1.14.0+php84-1",
+            "raw": "1.14.1+php84-2",
             "majorMinor": "1.14",
-            "normalized": "1.14.0"
+            "normalized": "1.14.1"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -12696,9 +12736,9 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "1.14.0+php83-1",
+            "raw": "1.14.1+php83-2",
             "majorMinor": "1.14",
-            "normalized": "1.14.0"
+            "normalized": "1.14.1"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
