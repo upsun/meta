@@ -457,9 +457,9 @@
           "min_disk_size": 256,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "26.8.60.11",
+            "raw": "26.8.61.11",
             "majorMinor": "26.8",
-            "normalized": "26.8.60"
+            "normalized": "26.8.61"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -11459,9 +11459,9 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "9.0.8-0psh1",
+            "raw": "9.0.9-0psh1",
             "majorMinor": "9.0",
-            "normalized": "9.0.8"
+            "normalized": "9.0.9"
           },
           "allow_scale_down": true,
           "storage_mount_point": null,
@@ -11500,9 +11500,9 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "8.1.12-0psh1",
+            "raw": "8.1.13-0psh1",
             "majorMinor": "8.1",
-            "normalized": "8.1.12"
+            "normalized": "8.1.13"
           },
           "allow_scale_down": true,
           "storage_mount_point": null,
@@ -11541,9 +11541,9 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "8.0.13-0psh1",
+            "raw": "8.0.14-0psh1",
             "majorMinor": "8.0",
-            "normalized": "8.0.13"
+            "normalized": "8.0.14"
           },
           "allow_scale_down": true,
           "storage_mount_point": null,
@@ -12106,6 +12106,46 @@
         },
         "upstream": {
           "status": "supported",
+          "releaseDate": null,
+          "eoasFrom": null,
+          "eolFrom": null,
+          "isLts": false,
+          "isMaintained": true,
+          "isEoas": false,
+          "isEol": false
+        },
+        "manifest": {
+          "endpoints": {
+            "mercure": {
+              "port": 3000,
+              "scheme": "http",
+              "default": true
+            }
+          },
+          "min_cpu_size": 0.1,
+          "min_mem_size": 64,
+          "is_persistent": null,
+          "min_disk_size": 256,
+          "allow_scale_up": true,
+          "package_version": {
+            "raw": "0.24.2-0psh1",
+            "majorMinor": "0.24",
+            "normalized": "0.24.2"
+          },
+          "allow_scale_down": true,
+          "storage_mount_point": "/mnt",
+          "default_container_profile": "BALANCED",
+          "supports_horizontal_scaling": null
+        }
+      },
+      "1": {
+        "upsun": {
+          "status": "incoming",
+          "internal_support": false,
+          "internal_status": "active"
+        },
+        "upstream": {
+          "status": "incoming",
           "releaseDate": null,
           "eoasFrom": null,
           "eolFrom": null,
