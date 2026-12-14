@@ -457,9 +457,9 @@
           "min_disk_size": 256,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "26.8.63.7",
+            "raw": "26.8.64.6",
             "majorMinor": "26.8",
-            "normalized": "26.8.63"
+            "normalized": "26.8.64"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -5461,9 +5461,9 @@
           "min_disk_size": null,
           "allow_scale_up": null,
           "package_version": {
-            "raw": "1.6.46-0psh1",
+            "raw": "1.6.47-0psh1",
             "majorMinor": "1.6",
-            "normalized": "1.6.46"
+            "normalized": "1.6.47"
           },
           "allow_scale_down": null,
           "storage_mount_point": null,
@@ -10355,7 +10355,7 @@
           "status": "retired",
           "releaseDate": "2022-12-25T00:00:00.000Z",
           "eoasFrom": null,
-          "eolFrom": "2026-03-31T00:00:00.000Z",
+          "eolFrom": "2026-04-01T00:00:00.000Z",
           "isLts": false,
           "isMaintained": false,
           "isEoas": true,
