@@ -8438,12 +8438,12 @@
       },
       "19": {
         "upsun": {
-          "status": "supported",
-          "internal_support": true,
+          "status": "incoming",
+          "internal_support": false,
           "internal_status": "active"
         },
         "upstream": {
-          "status": "supported",
+          "status": "incoming",
           "releaseDate": "2026-11-19T00:00:00.000Z",
           "eoasFrom": null,
           "eolFrom": "2031-11-19T00:00:00.000Z",
