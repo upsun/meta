@@ -9743,6 +9743,47 @@
           "supports_horizontal_scaling": false
         }
       },
+      "8.2": {
+        "upsun": {
+          "status": "supported",
+          "internal_support": true,
+          "internal_status": "active"
+        },
+        "upstream": {
+          "status": "deprecated",
+          "releaseDate": "2025-08-04T00:00:00.000Z",
+          "eoasFrom": "2025-11-18T00:00:00.000Z",
+          "eolFrom": "2030-09-01T00:00:00.000Z",
+          "isLts": false,
+          "isMaintained": true,
+          "isEoas": false,
+          "isEol": false
+        },
+        "manifest": {
+          "endpoints": {
+            "redis": {
+              "port": 6379,
+              "schema": "redis",
+              "scheme": "redis",
+              "default": true
+            }
+          },
+          "min_cpu_size": 0.1,
+          "min_mem_size": 64,
+          "is_persistent": null,
+          "min_disk_size": null,
+          "allow_scale_up": true,
+          "package_version": {
+            "raw": "8.2.13-0psh1",
+            "majorMinor": "8.2",
+            "normalized": "8.2.13"
+          },
+          "allow_scale_down": true,
+          "storage_mount_point": null,
+          "default_container_profile": "BALANCED",
+          "supports_horizontal_scaling": false
+        }
+      },
       "8.0": {
         "upsun": {
           "status": "supported",
@@ -9786,7 +9827,7 @@
       },
       "7.2": {
         "upsun": {
-          "status": "supported",
+          "status": "deprecated",
           "internal_support": true,
           "internal_status": "active"
         },
@@ -9797,7 +9838,7 @@
           "eolFrom": "2029-12-01T00:00:00.000Z",
           "isLts": false,
           "isMaintained": true,
-          "isEoas": false,
+          "isEoas": true,
           "isEol": false
         },
         "manifest": {
