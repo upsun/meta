@@ -457,9 +457,9 @@
           "min_disk_size": 256,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "26.8.61.11",
+            "raw": "26.8.64.6",
             "majorMinor": "26.8",
-            "normalized": "26.8.61"
+            "normalized": "26.8.64"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -5461,9 +5461,9 @@
           "min_disk_size": null,
           "allow_scale_up": null,
           "package_version": {
-            "raw": "1.6.46-0psh1",
+            "raw": "1.6.47-0psh1",
             "majorMinor": "1.6",
-            "normalized": "1.6.46"
+            "normalized": "1.6.47"
           },
           "allow_scale_down": null,
           "storage_mount_point": null,
@@ -7403,7 +7403,7 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "8.6.0-3+debsuryorg13.1+1",
+            "raw": "8.6.0-7+debsuryorg13.1+1",
             "majorMinor": "8.6",
             "normalized": "8.6.0"
           },
@@ -7446,7 +7446,7 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "8.5.13-3+debsuryorg13.1+1",
+            "raw": "8.5.13-4+debsuryorg13.1+1",
             "majorMinor": "8.5",
             "normalized": "8.5.13"
           },
@@ -7489,7 +7489,7 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "8.4.28-3+debsuryorg12.1+1",
+            "raw": "8.4.28-4+debsuryorg12.1+1",
             "majorMinor": "8.4",
             "normalized": "8.4.28"
           },
@@ -9743,6 +9743,47 @@
           "supports_horizontal_scaling": false
         }
       },
+      "8.2": {
+        "upsun": {
+          "status": "supported",
+          "internal_support": true,
+          "internal_status": "active"
+        },
+        "upstream": {
+          "status": "deprecated",
+          "releaseDate": "2025-08-04T00:00:00.000Z",
+          "eoasFrom": "2025-11-18T00:00:00.000Z",
+          "eolFrom": "2030-09-01T00:00:00.000Z",
+          "isLts": false,
+          "isMaintained": true,
+          "isEoas": false,
+          "isEol": false
+        },
+        "manifest": {
+          "endpoints": {
+            "redis": {
+              "port": 6379,
+              "schema": "redis",
+              "scheme": "redis",
+              "default": true
+            }
+          },
+          "min_cpu_size": 0.1,
+          "min_mem_size": 64,
+          "is_persistent": null,
+          "min_disk_size": null,
+          "allow_scale_up": true,
+          "package_version": {
+            "raw": "8.2.13-0psh1",
+            "majorMinor": "8.2",
+            "normalized": "8.2.13"
+          },
+          "allow_scale_down": true,
+          "storage_mount_point": null,
+          "default_container_profile": "BALANCED",
+          "supports_horizontal_scaling": false
+        }
+      },
       "8.0": {
         "upsun": {
           "status": "supported",
@@ -9786,7 +9827,7 @@
       },
       "7.2": {
         "upsun": {
-          "status": "supported",
+          "status": "deprecated",
           "internal_support": true,
           "internal_status": "active"
         },
@@ -9797,7 +9838,7 @@
           "eolFrom": "2029-12-01T00:00:00.000Z",
           "isLts": false,
           "isMaintained": true,
-          "isEoas": false,
+          "isEoas": true,
           "isEol": false
         },
         "manifest": {
@@ -10355,7 +10396,7 @@
           "status": "retired",
           "releaseDate": "2022-12-25T00:00:00.000Z",
           "eoasFrom": null,
-          "eolFrom": "2026-03-31T00:00:00.000Z",
+          "eolFrom": "2026-04-01T00:00:00.000Z",
           "isLts": false,
           "isMaintained": false,
           "isEoas": true,
@@ -11602,9 +11643,9 @@
           "min_disk_size": null,
           "allow_scale_up": null,
           "package_version": {
-            "raw": "9.1.0-2~bookworm",
+            "raw": "9.1.1-1~bookworm",
             "majorMinor": "9.1",
-            "normalized": "9.1.0"
+            "normalized": "9.1.1"
           },
           "allow_scale_down": null,
           "storage_mount_point": null,
