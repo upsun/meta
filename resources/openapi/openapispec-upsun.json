@@ -4926,7 +4926,7 @@
           "Blackfire Profiling"
         ],
         "summary": "Get recommendation statistics",
-        "description": "Returns recommendation statistics for the environment, optionally\nfiltered by transaction. Proxied from the Blackfire API. Each\nrecommendation includes the constraint details, occurrence count, and\nlinks to the latest profile and documentation.\n\nThe `transaction` filter uses the same transaction name as the profile\nlist (\"List profiling results\"): the `controller-name`\nheader that the Blackfire probe records with each profile, either\ndetected from the framework or set explicitly with the probe's\nset-transaction-name API.\n",
+        "description": "Returns recommendation statistics for the environment, optionally filtered by transaction. Proxied from the Blackfire API. Each recommendation includes the constraint details, occurrence count, and links to the latest profile and documentation.\n\nThe `transaction` filter uses the same transaction name as the profile list (\"List profiling results\"): the `controller-name` header that the Blackfire probe records with each profile, either detected from the framework or set explicitly with the probe's set-transaction-name API.",
         "operationId": "blackfire_profiles_recommendations",
         "parameters": [
           {
@@ -5318,7 +5318,7 @@
           "Blackfire Profiling"
         ],
         "summary": "List profiling results",
-        "description": "Returns a paginated list of profiles for the environment, optionally\nfiltered by transaction name. Proxied from the Blackfire API.\n\nA profile's transaction name is the `controller-name` header that the\nBlackfire probe records with each profile. The probe detects it\nautomatically from the framework's controller or route, or you can set\nit explicitly with `\\BlackfireProbe::setTransactionName()` (PHP) or\n`blackfire.probe.set_transaction_name()` (Python). An explicitly set\nname overrides the detected one.\n\nThe `transaction` filter matches this value exactly, while the `url`\nfilter performs a wildcard search that also covers the transaction\nname. Profiles for which no transaction name was detected or set\ncannot be found with the `transaction` filter.\n",
+        "description": "Returns a paginated list of profiles for the environment, optionally filtered by transaction name. Proxied from the Blackfire API.\n\nA profile's transaction name is the `controller-name` header that the Blackfire probe records with each profile. The probe detects it automatically from the framework's controller or route, or you can set it explicitly with the `setTransactionName()` method of the `\\BlackfireProbe` class (PHP) or with `blackfire.probe.set_transaction_name()` (Python). An explicitly set name overrides the detected one.\n\nThe `transaction` filter matches this value exactly, while the `url` filter performs a wildcard search that also covers the transaction name. Profiles with no transaction name never match a `transaction` value that contains a non-whitespace character.",
         "operationId": "blackfire_profiles_list",
         "parameters": [
           {
