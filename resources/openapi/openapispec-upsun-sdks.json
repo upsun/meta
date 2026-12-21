@@ -1633,7 +1633,7 @@
                     "Blackfire Monitoring"
                 ],
                 "summary": "Get server monitoring overview",
-                "description": "Returns time-series server monitoring data for the specified metrics (wall time, memory usage, peak memory usage, CPU load, stdout, requests per minute). Includes alert evaluations and APM quota usage. Data points contain metric values aggregated at the requested granularity.",
+                "description": "Returns time-series server monitoring data for the specified metrics (wall time, peak memory usage, CPU load, stdout, requests per minute). Includes alert evaluations and APM quota usage. Data points contain metric values aggregated at the requested granularity.",
                 "operationId": "blackfire_server_global",
                 "parameters": [
                     {
@@ -1683,7 +1683,7 @@
                     {
                         "name": "keys[]",
                         "in": "query",
-                        "description": "Metrics to retrieve (wall time, memory usage, peak memory, CPU load, stdout, requests per minute)",
+                        "description": "Metrics to retrieve (wall time, peak memory, CPU load, stdout, requests per minute)",
                         "required": true,
                         "style": "form",
                         "explode": true,
@@ -1693,7 +1693,6 @@
                                 "type": "string",
                                 "enum": [
                                     "wt",
-                                    "mu",
                                     "pmu",
                                     "load",
                                     "stdout",
@@ -2069,13 +2068,6 @@
                                                                 "example": 89698.03,
                                                                 "nullable": true
                                                             },
-                                                            "mu": {
-                                                                "description": "Memory usage in bytes",
-                                                                "type": "number",
-                                                                "format": "float",
-                                                                "example": 4521234,
-                                                                "nullable": true
-                                                            },
                                                             "pmu": {
                                                                 "description": "Peak memory usage in bytes",
                                                                 "type": "number",
@@ -2265,9 +2257,9 @@
                 ],
                 "x-return-types-union": "mixed",
                 "x-description": [
-                    "Returns time-series server monitoring data for the specified metrics (wall time, memory usage, peak memory usage,",
-                    "CPU load, stdout, requests per minute). Includes alert evaluations and APM quota usage. Data points contain",
-                    "metric values aggregated at the requested granularity."
+                    "Returns time-series server monitoring data for the specified metrics (wall time, peak memory usage, CPU load,",
+                    "stdout, requests per minute). Includes alert evaluations and APM quota usage. Data points contain metric values",
+                    "aggregated at the requested granularity."
                 ]
             }
         },
@@ -5356,7 +5348,7 @@
                     "Blackfire Profiling"
                 ],
                 "summary": "Get recommendation statistics",
-                "description": "Returns recommendation statistics for the environment, optionally\nfiltered by transaction. Proxied from the Blackfire API. Each\nrecommendation includes the constraint details, occurrence count, and\nlinks to the latest profile and documentation.\n\nThe `transaction` filter uses the same transaction name as the profile\nlist (\"List profiling results\"): the `controller-name`\nheader that the Blackfire probe records with each profile, either\ndetected from the framework or set explicitly with the probe's\nset-transaction-name API.\n",
+                "description": "Returns recommendation statistics for the environment, optionally filtered by transaction. Proxied from the Blackfire API. Each recommendation includes the constraint details, occurrence count, and links to the latest profile and documentation.\n\nThe `transaction` filter uses the same transaction name as the profile list (\"List profiling results\"): the `controller-name` header that the Blackfire probe records with each profile, either detected from the framework or set explicitly with the probe's set-transaction-name API.",
                 "operationId": "blackfire_profiles_recommendations",
                 "parameters": [
                     {
@@ -5766,7 +5758,7 @@
                     "Blackfire Profiling"
                 ],
                 "summary": "List profiling results",
-                "description": "Returns a paginated list of profiles for the environment, optionally\nfiltered by transaction name. Proxied from the Blackfire API.\n\nA profile's transaction name is the `controller-name` header that the\nBlackfire probe records with each profile. The probe detects it\nautomatically from the framework's controller or route, or you can set\nit explicitly with `\\BlackfireProbe::setTransactionName()` (PHP) or\n`blackfire.probe.set_transaction_name()` (Python). An explicitly set\nname overrides the detected one.\n\nThe `transaction` filter matches this value exactly, while the `url`\nfilter performs a wildcard search that also covers the transaction\nname. Profiles for which no transaction name was detected or set\ncannot be found with the `transaction` filter.\n",
+                "description": "Returns a paginated list of profiles for the environment, optionally filtered by transaction name. Proxied from the Blackfire API.\n\nA profile's transaction name is the `controller-name` header that the Blackfire probe records with each profile. The probe detects it automatically from the framework's controller or route, or you can set it explicitly with the `setTransactionName()` method of the `\\BlackfireProbe` class (PHP) or with `blackfire.probe.set_transaction_name()` (Python). An explicitly set name overrides the detected one.\n\nThe `transaction` filter matches this value exactly, while the `url` filter performs a wildcard search that also covers the transaction name. Profiles with no transaction name never match a `transaction` value that contains a non-whitespace character.",
                 "operationId": "blackfire_profiles_list",
                 "parameters": [
                     {
@@ -6587,10 +6579,11 @@
                     "Returns a paginated list of profiles for the environment, optionally filtered by transaction name. Proxied from",
                     "the Blackfire API. A profile's transaction name is the `controller-name` header that the Blackfire probe records",
                     "with each profile. The probe detects it automatically from the framework's controller or route, or you can set it",
-                    "explicitly with `\\BlackfireProbe::setTransactionName()` (PHP) or `blackfire.probe.set_transaction_name()`",
-                    "(Python). An explicitly set name overrides the detected one. The `transaction` filter matches this value exactly,",
-                    "while the `url` filter performs a wildcard search that also covers the transaction name. Profiles for which no",
-                    "transaction name was detected or set cannot be found with the `transaction` filter."
+                    "explicitly with the `setTransactionName()` method of the `\\BlackfireProbe` class (PHP) or with",
+                    "`blackfire.probe.set_transaction_name()` (Python). An explicitly set name overrides the detected one. The",
+                    "`transaction` filter matches this value exactly, while the `url` filter performs a wildcard search that also",
+                    "covers the transaction name. Profiles with no transaction name never match a `transaction` value that contains a",
+                    "non-whitespace character."
                 ]
             }
         },

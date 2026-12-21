@@ -1189,7 +1189,7 @@ paths:
       tags:
         - Blackfire Monitoring
       summary: Get server monitoring overview
-      description: Returns time-series server monitoring data for the specified metrics (wall time, memory usage, peak memory usage, CPU load, stdout, requests per minute). Includes alert evaluations and APM quota usage. Data points contain metric values aggregated at the requested granularity.
+      description: Returns time-series server monitoring data for the specified metrics (wall time, peak memory usage, CPU load, stdout, requests per minute). Includes alert evaluations and APM quota usage. Data points contain metric values aggregated at the requested granularity.
       operationId: blackfire_server_global
       parameters:
         - name: projectId
@@ -1226,7 +1226,7 @@ paths:
             example: 1704153600
         - name: keys[]
           in: query
-          description: Metrics to retrieve (wall time, memory usage, peak memory, CPU load, stdout, requests per minute)
+          description: Metrics to retrieve (wall time, peak memory, CPU load, stdout, requests per minute)
           required: true
           style: form
           explode: true
@@ -1236,7 +1236,6 @@ paths:
               type: string
               enum:
                 - wt
-                - mu
                 - pmu
                 - load
                 - stdout
@@ -1527,12 +1526,6 @@ paths:
                               type: number
                               format: float
                               example: 89698.03
-                              nullable: true
-                            mu:
-                              description: Memory usage in bytes
-                              type: number
-                              format: float
-                              example: 4521234
                               nullable: true
                             pmu:
                               description: Peak memory usage in bytes
@@ -3899,17 +3892,10 @@ paths:
       tags:
         - Blackfire Profiling
       summary: Get recommendation statistics
-      description: |
-        Returns recommendation statistics for the environment, optionally
-        filtered by transaction. Proxied from the Blackfire API. Each
-        recommendation includes the constraint details, occurrence count, and
-        links to the latest profile and documentation.
+      description: |-
+        Returns recommendation statistics for the environment, optionally filtered by transaction. Proxied from the Blackfire API. Each recommendation includes the constraint details, occurrence count, and links to the latest profile and documentation.
 
-        The `transaction` filter uses the same transaction name as the profile
-        list ("List profiling results"): the `controller-name`
-        header that the Blackfire probe records with each profile, either
-        detected from the framework or set explicitly with the probe's
-        set-transaction-name API.
+        The `transaction` filter uses the same transaction name as the profile list ("List profiling results"): the `controller-name` header that the Blackfire probe records with each profile, either detected from the framework or set explicitly with the probe's set-transaction-name API.
       operationId: blackfire_profiles_recommendations
       parameters:
         - name: projectId
@@ -4198,21 +4184,12 @@ paths:
       tags:
         - Blackfire Profiling
       summary: List profiling results
-      description: |
-        Returns a paginated list of profiles for the environment, optionally
-        filtered by transaction name. Proxied from the Blackfire API.
+      description: |-
+        Returns a paginated list of profiles for the environment, optionally filtered by transaction name. Proxied from the Blackfire API.
 
-        A profile's transaction name is the `controller-name` header that the
-        Blackfire probe records with each profile. The probe detects it
-        automatically from the framework's controller or route, or you can set
-        it explicitly with `\BlackfireProbe::setTransactionName()` (PHP) or
-        `blackfire.probe.set_transaction_name()` (Python). An explicitly set
-        name overrides the detected one.
+        A profile's transaction name is the `controller-name` header that the Blackfire probe records with each profile. The probe detects it automatically from the framework's controller or route, or you can set it explicitly with the `setTransactionName()` method of the `\BlackfireProbe` class (PHP) or with `blackfire.probe.set_transaction_name()` (Python). An explicitly set name overrides the detected one.
 
-        The `transaction` filter matches this value exactly, while the `url`
-        filter performs a wildcard search that also covers the transaction
-        name. Profiles for which no transaction name was detected or set
-        cannot be found with the `transaction` filter.
+        The `transaction` filter matches this value exactly, while the `url` filter performs a wildcard search that also covers the transaction name. Profiles with no transaction name never match a `transaction` value that contains a non-whitespace character.
       operationId: blackfire_profiles_list
       parameters:
         - name: projectId
