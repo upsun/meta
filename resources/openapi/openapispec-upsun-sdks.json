@@ -5805,18 +5805,6 @@
                         }
                     },
                     {
-                        "name": "limit",
-                        "in": "query",
-                        "description": "Number of profiles per page.",
-                        "required": false,
-                        "schema": {
-                            "type": "integer",
-                            "default": null,
-                            "maximum": 100,
-                            "minimum": 1
-                        }
-                    },
-                    {
                         "name": "url",
                         "in": "query",
                         "description": "Wildcard search across URI, name, and transaction name.",
@@ -5954,8 +5942,10 @@
                     {
                         "name": "items_per_page",
                         "in": "query",
+                        "description": "Number of items per page.",
                         "required": false,
                         "schema": {
+                            "description": "Number of items per page.",
                             "type": "integer",
                             "default": null,
                             "maximum": 100,
