@@ -457,9 +457,9 @@
           "min_disk_size": 256,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "26.8.72.6",
+            "raw": "26.8.73.10",
             "majorMinor": "26.8",
-            "normalized": "26.8.72"
+            "normalized": "26.8.73"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -500,9 +500,9 @@
           "min_disk_size": 256,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "26.3.82.2",
+            "raw": "26.3.83.10",
             "majorMinor": "26.3",
-            "normalized": "26.3.82"
+            "normalized": "26.3.83"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -5569,6 +5569,46 @@
       "repo_name": "mongodb-enterprise"
     },
     "versions": {
+      "8.0": {
+        "upsun": {
+          "status": "incoming",
+          "internal_support": false,
+          "internal_status": "active"
+        },
+        "upstream": {
+          "status": "incoming",
+          "releaseDate": "2024-10-31T00:00:00.000Z",
+          "eoasFrom": null,
+          "eolFrom": "2029-10-31T00:00:00.000Z",
+          "isLts": false,
+          "isMaintained": true,
+          "isEoas": false,
+          "isEol": false
+        },
+        "manifest": {
+          "endpoints": {
+            "mongodb": {
+              "port": 27017,
+              "schema": "mongodb",
+              "scheme": "mongodb"
+            }
+          },
+          "min_cpu_size": 0.1,
+          "min_mem_size": 448,
+          "is_persistent": null,
+          "min_disk_size": 512,
+          "allow_scale_up": null,
+          "package_version": {
+            "raw": "7.0.50",
+            "majorMinor": "7.0",
+            "normalized": "7.0.50"
+          },
+          "allow_scale_down": null,
+          "storage_mount_point": "/mnt",
+          "default_container_profile": "HIGH_MEMORY",
+          "supports_horizontal_scaling": null
+        }
+      },
       "7.0": {
         "upsun": {
           "status": "supported",
@@ -12306,9 +12346,9 @@
           "min_disk_size": 256,
           "allow_scale_up": null,
           "package_version": {
-            "raw": "8.19.26",
+            "raw": "8.19.27",
             "majorMinor": "8.19",
-            "normalized": "8.19.26"
+            "normalized": "8.19.27"
           },
           "allow_scale_down": null,
           "storage_mount_point": "/mnt",
