@@ -11242,6 +11242,68 @@
                 ]
             }
         },
+        "/projects/{projectId}/environments/{environmentId}/edge-refresh": {
+            "post": {
+                "parameters": [
+                    {
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "string"
+                        },
+                        "name": "projectId"
+                    },
+                    {
+                        "in": "path",
+                        "required": true,
+                        "schema": {
+                            "type": "string"
+                        },
+                        "name": "environmentId"
+                    }
+                ],
+                "operationId": "refresh-environment-edge",
+                "responses": {
+                    "default": {
+                        "description": "",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/AcceptedResponse"
+                                }
+                            }
+                        }
+                    }
+                },
+                "requestBody": {
+                    "description": "",
+                    "required": true,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/EnvironmentEdgeRefreshInput"
+                            }
+                        }
+                    }
+                },
+                "tags": [
+                    "Environment"
+                ],
+                "x-property-id-kebab": "refresh-environment-edge",
+                "x-tag-id-kebab": "Environment",
+                "x-return-types-displayReturn": false,
+                "x-phpdoc": {
+                    "return": "\\Upsun\\Model\\AcceptedResponse"
+                },
+                "x-ndjson-stream": false,
+                "x-stream-item-type": null,
+                "x-returnable": true,
+                "x-return-types": [
+                    "\\Upsun\\Model\\AcceptedResponse"
+                ],
+                "x-return-types-union": "\\Upsun\\Model\\AcceptedResponse"
+            }
+        },
         "/projects/{projectId}/environments/{environmentId}/initialize": {
             "post": {
                 "parameters": [
@@ -19879,9 +19941,6 @@
                                     "region"
                                 ],
                                 "properties": {
-                                    "organization_id": {
-                                        "$ref": "#/components/schemas/OrganizationID"
-                                    },
                                     "region": {
                                         "$ref": "#/components/schemas/RegionID"
                                     },
@@ -46762,6 +46821,21 @@
                 },
                 "additionalProperties": false
             },
+            "EnvironmentEdgeRefreshInput": {
+                "type": "object",
+                "properties": {
+                    "purge": {
+                        "type": "boolean",
+                        "title": "Purge edge cache",
+                        "description": "Purge the edge cache for the environment's hostnames",
+                        "x-isDateTime": false,
+                        "x-description": [
+                            "Purge the edge cache for the environment's hostnames"
+                        ]
+                    }
+                },
+                "additionalProperties": false
+            },
             "EnvironmentInitializeInput": {
                 "type": "object",
                 "properties": {
@@ -46862,10 +46936,10 @@
                     "safe": {
                         "type": "boolean",
                         "title": "Safe maintenance redeploy",
-                        "description": "Redeploy even if the last state update was not successful, and always upgrade the service images",
+                        "description": "Redeploy the current deployment with upgraded service images, without rebuilding from the latest code",
                         "x-isDateTime": false,
                         "x-description": [
-                            "Redeploy even if the last state update was not successful, and always upgrade the service images"
+                            "Redeploy the current deployment with upgraded service images, without rebuilding from the latest code"
                         ]
                     }
                 },
@@ -53787,6 +53861,15 @@
                             "Serve clones and fetches with git upload-pack instead of dulwich."
                         ]
                     },
+                    "deployment_target_notifications": {
+                        "type": "boolean",
+                        "title": "Deployment target notifications",
+                        "description": "Send a notification when an environment starts or stops using an enterprise deployment target.",
+                        "x-isDateTime": false,
+                        "x-description": [
+                            "Send a notification when an environment starts or stops using an enterprise deployment target."
+                        ]
+                    },
                     "enable_routes_tracing": {
                         "type": "boolean",
                         "title": "Enable routes tracing",
@@ -53873,6 +53956,20 @@
                         "x-description": [
                             "Where the project's domain claims are held: in the region (regional) or in the store shared by every region",
                             "(global)."
+                        ]
+                    },
+                    "domain_claim_level": {
+                        "type": "string",
+                        "enum": [
+                            "org",
+                            "project"
+                        ],
+                        "title": "Domain claim level",
+                        "description": "Who the project's domain claims are held for in the global store: the project, or its organization, so that any project in it can use the domains without proving their ownership.",
+                        "x-isDateTime": false,
+                        "x-description": [
+                            "Who the project's domain claims are held for in the global store: the project, or its organization, so that any",
+                            "project in it can use the domains without proving their ownership."
                         ]
                     },
                     "enable_guaranteed_resources": {
@@ -54195,12 +54292,23 @@
                                     "The template of the development domain of the environments the third-party edge is enabled for, can include",
                                     "{project} and {environment} placeholders. Null means the project's development_domain_template."
                                 ]
+                            },
+                            "purge_cache_on_deploy": {
+                                "type": "boolean",
+                                "title": "Purge Cache on Deploy",
+                                "description": "Whether deployments purge the environment's cached content at the edge. False leaves it: a full purge sends all traffic back to the origin at once, which can bring a busy origin down. Some deployments purge even when it is false: a pause or a resume, and one that turns HTTP access control on or turns the cache off on a route.",
+                                "x-description": [
+                                    "Whether deployments purge the environment's cached content at the edge. False leaves it: a full purge sends all",
+                                    "traffic back to the origin at once, which can bring a busy origin down. Some deployments purge even when it is",
+                                    "false: a pause or a resume, and one that turns HTTP access control on or turns the cache off on a route."
+                                ]
                             }
                         },
                         "required": [
                             "allowed",
                             "enabled_for_new_environments",
-                            "development_domain_template"
+                            "development_domain_template",
+                            "purge_cache_on_deploy"
                         ],
                         "additionalProperties": false,
                         "title": "Edge Settings",
@@ -54273,6 +54381,7 @@
                     "enable_explicit_empty_routes",
                     "validation_engine",
                     "native_git_transfer",
+                    "deployment_target_notifications",
                     "enable_routes_tracing",
                     "image_deployment_validation",
                     "support_generic_images",
@@ -54281,6 +54390,7 @@
                     "disable_agent_error_reporter",
                     "requires_domain_ownership",
                     "domain_claim_store",
+                    "domain_claim_level",
                     "enable_guaranteed_resources",
                     "git_server",
                     "activity_logs_max_size",
@@ -54447,6 +54557,28 @@
                         "x-isDateTime": false,
                         "x-description": [
                             "Configuration for the maintenance window schedule"
+                        ]
+                    },
+                    "edge": {
+                        "type": "object",
+                        "properties": {
+                            "purge_cache_on_deploy": {
+                                "type": "boolean",
+                                "title": "Purge Cache on Deploy",
+                                "description": "Whether deployments purge the environment's cached content at the edge. False leaves it: a full purge sends all traffic back to the origin at once, which can bring a busy origin down. Some deployments purge even when it is false: a pause or a resume, and one that turns HTTP access control on or turns the cache off on a route.",
+                                "x-description": [
+                                    "Whether deployments purge the environment's cached content at the edge. False leaves it: a full purge sends all",
+                                    "traffic back to the origin at once, which can bring a busy origin down. Some deployments purge even when it is",
+                                    "false: a pause or a resume, and one that turns HTTP access control on or turns the cache off on a route."
+                                ]
+                            }
+                        },
+                        "additionalProperties": false,
+                        "title": "Edge Settings",
+                        "description": "Third-party edge provider configuration for this project.",
+                        "x-isDateTime": false,
+                        "x-description": [
+                            "Third-party edge provider configuration for this project."
                         ]
                     }
                 },
