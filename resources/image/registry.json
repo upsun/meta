@@ -457,9 +457,9 @@
           "min_disk_size": 256,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "26.8.74.6",
+            "raw": "26.8.75.5",
             "majorMinor": "26.8",
-            "normalized": "26.8.74"
+            "normalized": "26.8.75"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -500,9 +500,9 @@
           "min_disk_size": 256,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "26.3.84.3",
+            "raw": "26.3.85.2",
             "majorMinor": "26.3",
-            "normalized": "26.3.84"
+            "normalized": "26.3.85"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
