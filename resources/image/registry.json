@@ -10272,12 +10272,12 @@
     "versions": {
       "4.1": {
         "upsun": {
-          "status": "incoming",
+          "status": "supported",
           "internal_support": true,
           "internal_status": "active"
         },
         "upstream": {
-          "status": "incoming",
+          "status": "supported",
           "releaseDate": "2025-12-25T00:00:00.000Z",
           "eoasFrom": null,
           "eolFrom": "2029-03-31T00:00:00.000Z",
@@ -10299,7 +10299,7 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "4.1.0~preview2-0psh1",
+            "raw": "4.1.0-0psh1",
             "majorMinor": "4.1",
             "normalized": "4.1.0"
           },
