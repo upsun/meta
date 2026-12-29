@@ -457,9 +457,9 @@
           "min_disk_size": 256,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "26.8.78.4",
+            "raw": "26.8.79.8",
             "majorMinor": "26.8",
-            "normalized": "26.8.78"
+            "normalized": "26.8.79"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -500,9 +500,9 @@
           "min_disk_size": 256,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "26.3.85.2",
+            "raw": "26.3.86.10",
             "majorMinor": "26.3",
-            "normalized": "26.3.85"
+            "normalized": "26.3.86"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -7443,7 +7443,7 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "8.6.1-1+debsuryorg13.1+1",
+            "raw": "8.6.1-2+debsuryorg13.1+1",
             "majorMinor": "8.6",
             "normalized": "8.6.1"
           },
@@ -7486,7 +7486,7 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "8.5.14-1+debsuryorg13.1+1",
+            "raw": "8.5.14-2+debsuryorg13.1+1",
             "majorMinor": "8.5",
             "normalized": "8.5.14"
           },
@@ -7529,7 +7529,7 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "8.4.29-1+debsuryorg12.1+1",
+            "raw": "8.4.29-2+debsuryorg12.1+1",
             "majorMinor": "8.4",
             "normalized": "8.4.29"
           },
@@ -12728,9 +12728,9 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "1.14.2+php86-1",
+            "raw": "1.14.3+php86-1",
             "majorMinor": "1.14",
-            "normalized": "1.14.2"
+            "normalized": "1.14.3"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -12771,9 +12771,9 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "1.14.2+php85-1",
+            "raw": "1.14.3+php85-1",
             "majorMinor": "1.14",
-            "normalized": "1.14.2"
+            "normalized": "1.14.3"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -12814,9 +12814,9 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "1.14.2+php84-1",
+            "raw": "1.14.3+php84-1",
             "majorMinor": "1.14",
-            "normalized": "1.14.2"
+            "normalized": "1.14.3"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -12857,9 +12857,9 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "1.14.2+php83-1",
+            "raw": "1.14.3+php83-1",
             "majorMinor": "1.14",
-            "normalized": "1.14.2"
+            "normalized": "1.14.3"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -12900,9 +12900,9 @@
           "min_disk_size": null,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "1.14.2+php82-1",
+            "raw": "1.14.3+php82-1",
             "majorMinor": "1.14",
-            "normalized": "1.14.2"
+            "normalized": "1.14.3"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
