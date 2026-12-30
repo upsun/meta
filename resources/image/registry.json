@@ -457,9 +457,9 @@
           "min_disk_size": 256,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "26.8.79.8",
+            "raw": "26.8.80.15",
             "majorMinor": "26.8",
-            "normalized": "26.8.79"
+            "normalized": "26.8.80"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -500,9 +500,9 @@
           "min_disk_size": 256,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "26.3.86.10",
+            "raw": "26.3.87.14",
             "majorMinor": "26.3",
-            "normalized": "26.3.86"
+            "normalized": "26.3.87"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -3316,9 +3316,9 @@
           "min_disk_size": null,
           "allow_scale_up": null,
           "package_version": {
-            "raw": "9.17.1-0psh1",
-            "majorMinor": "9.17",
-            "normalized": "9.17.1"
+            "raw": "9.18.0-0psh1",
+            "majorMinor": "9.18",
+            "normalized": "9.18.0"
           },
           "allow_scale_down": null,
           "storage_mount_point": null,
@@ -10278,9 +10278,9 @@
         },
         "upstream": {
           "status": "supported",
-          "releaseDate": "2025-12-25T00:00:00.000Z",
+          "releaseDate": "2026-12-25T00:00:00.000Z",
           "eoasFrom": null,
-          "eolFrom": "2029-03-31T00:00:00.000Z",
+          "eolFrom": "2030-03-31T00:00:00.000Z",
           "isLts": false,
           "isMaintained": true,
           "isEoas": false,
