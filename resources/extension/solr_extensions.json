@@ -11,6 +11,9 @@
         },
         "10.0": {
           "status": "available"
+        },
+        "10.1": {
+          "status": "available"
         }
       }
     },
@@ -36,6 +39,9 @@
         },
         "10.0": {
           "status": "available"
+        },
+        "10.1": {
+          "status": "available"
         }
       }
     },
@@ -50,6 +56,9 @@
         },
         "10.0": {
           "status": "available"
+        },
+        "10.1": {
+          "status": "available"
         }
       }
     },
@@ -57,6 +66,9 @@
       "description": "Vector search acceleration module based on cuVS.",
       "versions": {
         "10.0": {
+          "status": "available"
+        },
+        "10.1": {
           "status": "available"
         }
       }
@@ -72,6 +84,9 @@
         },
         "10.0": {
           "status": "available"
+        },
+        "10.1": {
+          "status": "available"
         }
       }
     },
@@ -85,6 +100,9 @@
           "status": "available"
         },
         "10.0": {
+          "status": "available"
+        },
+        "10.1": {
           "status": "available"
         }
       }
@@ -133,6 +151,9 @@
         },
         "10.0": {
           "status": "available"
+        },
+        "10.1": {
+          "status": "available"
         }
       }
     },
@@ -147,6 +168,9 @@
         },
         "10.0": {
           "status": "available"
+        },
+        "10.1": {
+          "status": "available"
         }
       }
     },
@@ -154,6 +178,9 @@
       "description": "Language model resources used by NLP-oriented features.",
       "versions": {
         "10.0": {
+          "status": "available"
+        },
+        "10.1": {
           "status": "available"
         }
       }
@@ -180,6 +207,9 @@
         },
         "10.0": {
           "status": "available"
+        },
+        "10.1": {
+          "status": "available"
         }
       }
     },
@@ -193,6 +223,9 @@
           "status": "available"
         },
         "10.0": {
+          "status": "available"
+        },
+        "10.1": {
           "status": "available"
         }
       }
@@ -208,6 +241,9 @@
         },
         "10.0": {
           "status": "available"
+        },
+        "10.1": {
+          "status": "available"
         }
       }
     },
@@ -222,6 +258,9 @@
         },
         "10.0": {
           "status": "available"
+        },
+        "10.1": {
+          "status": "available"
         }
       }
     },
@@ -235,6 +274,9 @@
           "status": "available"
         },
         "10.0": {
+          "status": "available"
+        },
+        "10.1": {
           "status": "available"
         }
       }

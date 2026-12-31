@@ -457,9 +457,9 @@
           "min_disk_size": 256,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "26.8.80.15",
+            "raw": "26.8.81.5",
             "majorMinor": "26.8",
-            "normalized": "26.8.80"
+            "normalized": "26.8.81"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -500,9 +500,9 @@
           "min_disk_size": 256,
           "allow_scale_up": true,
           "package_version": {
-            "raw": "26.3.87.14",
+            "raw": "26.3.88.4",
             "majorMinor": "26.3",
-            "normalized": "26.3.87"
+            "normalized": "26.3.88"
           },
           "allow_scale_down": true,
           "storage_mount_point": "/mnt",
@@ -3316,9 +3316,9 @@
           "min_disk_size": null,
           "allow_scale_up": null,
           "package_version": {
-            "raw": "9.18.0-0psh1",
-            "majorMinor": "9.18",
-            "normalized": "9.18.0"
+            "raw": "9.19.1-0psh1",
+            "majorMinor": "9.19",
+            "normalized": "9.19.1"
           },
           "allow_scale_down": null,
           "storage_mount_point": null,
@@ -7503,7 +7503,7 @@
           "internal_status": "active"
         },
         "upstream": {
-          "status": "supported",
+          "status": "deprecated",
           "releaseDate": "2024-11-21T00:00:00.000Z",
           "eoasFrom": "2026-12-31T00:00:00.000Z",
           "eolFrom": "2028-12-31T00:00:00.000Z",
@@ -7589,7 +7589,7 @@
           "internal_status": "active"
         },
         "upstream": {
-          "status": "deprecated",
+          "status": "retired",
           "releaseDate": "2022-12-08T00:00:00.000Z",
           "eoasFrom": "2024-12-31T00:00:00.000Z",
           "eolFrom": "2026-12-31T00:00:00.000Z",
@@ -10817,6 +10817,46 @@
       "repo_name": "solr"
     },
     "versions": {
+      "10.1": {
+        "upsun": {
+          "status": "supported",
+          "internal_support": true,
+          "internal_status": "active"
+        },
+        "upstream": {
+          "status": "supported",
+          "releaseDate": "2026-03-03T00:00:00.000Z",
+          "eoasFrom": null,
+          "eolFrom": null,
+          "isLts": false,
+          "isMaintained": true,
+          "isEoas": false,
+          "isEol": false
+        },
+        "manifest": {
+          "endpoints": {
+            "solr": {
+              "port": 8080,
+              "scheme": "solr",
+              "default": true
+            }
+          },
+          "min_cpu_size": 0.1,
+          "min_mem_size": 448,
+          "is_persistent": null,
+          "min_disk_size": 256,
+          "allow_scale_up": true,
+          "package_version": {
+            "raw": "10.1.0-0psh1",
+            "majorMinor": "10.1",
+            "normalized": "10.1.0"
+          },
+          "allow_scale_down": true,
+          "storage_mount_point": "/mnt",
+          "default_container_profile": "HIGH_MEMORY",
+          "supports_horizontal_scaling": null
+        }
+      },
       "10.0": {
         "upsun": {
           "status": "supported",
